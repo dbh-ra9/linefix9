@@ -6,6 +6,13 @@ vibecoded by Claude, tested and validated by me
 **Maybe you bought a used M1 Air and the seller is being an asshole?** 
 Fear not! linefix9 is here to ease your woes!  
 
+### Before (zoom to see)
+<img width="1201" height="1232" alt="before" src="https://github.com/user-attachments/assets/c1d7e590-d8a0-40a9-ad9b-9b7a18e4b0b7" />
+
+### After (zoom to see)
+<img width="1232" height="1201" alt="after" src="https://github.com/user-attachments/assets/abf85e89-bada-403c-aedb-4d956fd9a368" />
+
+
 linefix9 displays lines (ironically) over the better parts of your display via an invisible overlay in order to mask the backlight lines caused by Apple's incompetency. Don't worry, it doesn't show up in screen recordings or screenshots.
 
 linefix9 was tested on an M1 MacBook Air (main victim), but it should work on other Apple laptops. You can manually use the menubar item to set:
