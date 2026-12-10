@@ -1,0 +1,6 @@
+LineFix.app/
+*.png
+*.jpg
+*.dng
+.DS_Store
+__pycache__/
