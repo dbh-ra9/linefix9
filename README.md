@@ -6,12 +6,11 @@ vibecoded by Claude, tested and validated by me
 **Maybe you bought a used M1 Air and the seller is being an asshole?** 
 Fear not! linefix9 is here to ease your woes!  
 
-### Before (zoom to see)
-<img width="1201" height="1232" alt="before" src="https://github.com/user-attachments/assets/c1d7e590-d8a0-40a9-ad9b-9b7a18e4b0b7" />
+### Before (zoom to see better)
+<img width="1835" height="1093" alt="before" src="https://github.com/user-attachments/assets/03c0ec9a-43e4-4842-be21-5f16fcc61207" />
 
-### After (zoom to see)
-<img width="1232" height="1201" alt="after" src="https://github.com/user-attachments/assets/abf85e89-bada-403c-aedb-4d956fd9a368" />
-
+### After (zoom to see better)
+<img width="1835" height="1093" alt="after" src="https://github.com/user-attachments/assets/8ac00146-19fd-4c69-84a6-a264d5b9d625" />
 
 linefix9 displays lines (ironically) over the better parts of your display via an invisible overlay in order to mask the backlight lines caused by Apple's incompetency. Don't worry, it doesn't show up in screen recordings or screenshots.
 
